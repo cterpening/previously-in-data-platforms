@@ -1,0 +1,60 @@
+{
+  "show": "Previously in Data Platforms",
+  "title": "What your data-sharing rules actually enforce",
+  "summary": "Snowflake makes join policies generally available and previews two ways to manage integration boundaries.",
+  "period": "Coverage date 2026-12-09 · Published Dec. 10, 2026",
+  "published": "Dec. 10, 2026",
+  "highlights": [
+    "Join policies are generally available on Enterprise Edition and above",
+    "Horizon Catalog connectors get documented stable egress ranges in preview",
+    "Organization Usage previews a cross-account integrations inventory"
+  ],
+  "say": {
+    "IP": "I-P",
+    "Horizon Catalog": "Horizon Catalog"
+  },
+  "chapters": [
+    [
+      "Opening",
+      "Previously in Data Platforms. For December ninth: Snowflake makes join policies generally available, previews stable network ranges for Horizon Catalog connectors, and adds a preview inventory of integrations across accounts. This independent briefing uses AI-generated narration."
+    ],
+    [
+      "Join policies · Test the consumer query",
+      "A Snowflake join policy controls whether queries on a protected table or view must join another object. It can also limit which columns are allowed as join keys. It’s now generally available in Enterprise Edition and above. Think of a supplier that wants a trusted partner to match orders to its own records without just opening the supplier’s table.\n\nBefore rolling it out, run one allowed join and one plain select as the intended consumer role. Check that the join works and the select fails when the policy requires a join. Also check that the consumer can’t read an unprotected base table through a separate grant. A join policy shapes the query; Snowflake says it isn’t a guarantee against disclosure. Keep the other controls your sharing design requires."
+    ],
+    [
+      "Horizon Catalog · Narrow the network change",
+      "For the Horizon Catalog connectors used to reach external business intelligence tools, Snowflake now publishes stable outbound IP ranges through a system function. That’s a preview, and it’s a network change, not a new permission to read a report. If a firewall change is needed, confirm the applicable range and test a single nonproduction connector before changing rules for a wider rollout."
+    ],
+    [
+      "Organization Usage · Inventory the integrations",
+      "A second preview adds an Integrations view to the organization account. It brings together integration metadata from across accounts, including ownership and whether the integrations are enabled. Use it to spot an integration whose owner or purpose needs a closer look, then confirm its current configuration in the account before acting. An inventory row doesn’t tell you whether the path is actually in use."
+    ],
+    [
+      "Close",
+      "The quick takeaway: test the query with the role a partner actually gets, and test the network path separately. That’s Previously in Data Platforms."
+    ]
+  ],
+  "sources": [
+    [
+      "Snowflake: December 9 join-policy general availability",
+      "https://docs.snowflake.com/en/release-notes/2026/other/2026-12-09-join-policies-ga"
+    ],
+    [
+      "Snowflake: join-policy behavior and limitations",
+      "https://docs.snowflake.com/en/user-guide/join-policies"
+    ],
+    [
+      "Snowflake: stable connector egress preview",
+      "https://docs.snowflake.com/en/release-notes/2026/other/2026-12-09-horizon-catalog-connectors-stable-egress-ips"
+    ],
+    [
+      "Snowflake: organization integrations inventory preview",
+      "https://docs.snowflake.com/en/release-notes/2026/other/2026-12-09-organization-usage-integrations-view-preview"
+    ],
+    [
+      "Snowflake: Integrations view scope and columns",
+      "https://docs.snowflake.com/en/sql-reference/organization-usage/integrations"
+    ]
+  ]
+}

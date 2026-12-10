@@ -1,0 +1,52 @@
+{
+  "title": "Make the warehouse faster without changing the answers",
+  "summary": "Snowflake’s Dynamic Tables and Optima Clustering updates call for two different before-and-after checks.",
+  "highlights": [
+    "Dynamic Tables: compare history and refresh time",
+    "Optima Clustering: measure query and maintenance cost",
+    "Change one thing at a time"
+  ],
+  "sources": [
+    [
+      "Snowflake: faster Type 2 pipelines with Dynamic Tables",
+      "https://docs.snowflake.com/en/release-notes/2026/other/2026-12-04-dynamic-tables-scd-type-2-lead-lag"
+    ],
+    [
+      "Snowflake: Optima automatic clustering key selection (GA)",
+      "https://docs.snowflake.com/en/release-notes/2026/other/2026-12-04-optima-clustering-key-selection-ga"
+    ]
+  ],
+  "chapters": [
+    [
+      "Opening",
+      "Previously in Data Platforms. Snowflake has two changes that might speed up a warehouse. One is about refreshing a table that keeps history. The other lets Snowflake choose how to cluster a table. Both need a before-and-after test, but not the same one."
+    ],
+    [
+      "About the show",
+      "This is an independent data-platform briefing with AI-generated narration. Today is a Snowflake-focused edition."
+    ],
+    [
+      "Dynamic Tables · Check that the history still holds",
+      "On December fourth, Snowflake documented a change to incremental refresh for supported Dynamic Tables that use top-level LEAD or LAG window functions. Snowflake can reuse stored values to do less work. Those functions are common in Type Two dimensions, which keep a record of how a customer or product changed over time.\n\nIf you already run one of those pipelines, compare a small historical slice before and after. Take a customer who changed region twice, and check which region is attached to an order from each period. You want the same effective dates and reporting totals, then you can look for less refresh time. This isn’t a promise that every window function or every table definition speeds up."
+    ],
+    [
+      "Optima Clustering · Check both sides of the bill",
+      "Snowflake also made automatic clustering key selection generally available. Instead of picking the key yourself, you can opt in and let Snowflake pick one when it expects the gain to justify the cost. If a table already has an explicit clustering key, Snowflake says to drop that key before enabling automatic selection. That’s a reason to start on a test table, not to switch a big production table just to see what happens.\n\nPick two or three real query shapes and record latency and bytes scanned. Then watch clustering credits as well as query performance. The release changes how some of the clustering work is billed, but that does not make ongoing clustering free."
+    ],
+    [
+      "Close",
+      "Speed up the refresh or change the clustering, not both at once. Otherwise, if the dashboard gets faster or more expensive, you won’t know which change did it. That’s Previously in Data Platforms."
+    ]
+  ],
+  "show": "Previously in Data Platforms",
+  "period": "Coverage date 2026-12-04 · Published Dec. 9, 2026",
+  "say": {
+    "Q&A": "Q and A",
+    "SQL": "S-Q-L",
+    "KPI": "K-P-I",
+    "Power BI": "Power B-I",
+    "Databricks": "Data bricks",
+    "DirectQuery": "Direct Query",
+    "REPLACE USING": "Replace Using"
+  }
+}

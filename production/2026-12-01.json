@@ -1,0 +1,53 @@
+{
+  "title": "When a data pipeline should say no",
+  "summary": "Snowflake puts a failed quality check to work, and Databricks handles partial snapshots that arrive out of order.",
+  "highlights": [
+    "Snowflake: hold downstream refreshes when a quality check fails",
+    "Databricks: the latest sequence wins for a key",
+    "Test bad data and alert on the age of the last good result"
+  ],
+  "sources": [
+    [
+      "Snowflake: violation actions for data quality checks (preview)",
+      "https://docs.snowflake.com/en/release-notes/2026/other/2026-12-01-data-quality-violation-actions"
+    ],
+    [
+      "Databricks: December notes for REPLACE USING flows",
+      "https://docs.databricks.com/aws/en/release-notes/product/2026/december#replace-using-flows-are-now-generally-available"
+    ]
+  ],
+  "chapters": [
+    [
+      "Opening",
+      "Previously in Data Platforms. A quality check fails in Snowflake. Should the dashboard show bad data, or keep the last good answer? And in Databricks, what happens if an old update shows up after a new one?"
+    ],
+    [
+      "About the show",
+      "This is an independent briefing on Databricks, Microsoft Fabric, Snowflake, and the systems they connect to. The narration is AI-generated."
+    ],
+    [
+      "Snowflake · Keep the last good result",
+      "Snowflake introduced violation actions for data quality checks in preview on December first. One action skips downstream dynamic table refreshes when a check fails. The tables keep their previous results, then resume refreshing once the check passes. That action requires the data metric function to run on changes.\n\nThat’s a useful trade when the wrong number is worse than a late number. But an old number can still look perfectly healthy on a dashboard. Show the age of the last successful refresh. And in a test pipeline, make the check fail on purpose so you can see whether the stale-data alert reaches the right person. Then fix the test data and check that the downstream refresh starts again."
+    ],
+    [
+      "Databricks · Handle out-of-order updates",
+      "Databricks’ December first notes also mark REPLACE USING flows as generally available, with Databricks Runtime 18.2 or newer required. The flow can take a partial snapshot and replace target rows for the keys in that snapshot, without touching unrelated rows. A sequence column can make the highest sequence win for each key even when updates arrive out of order.\n\nFor a quick test, send two updates for one customer in reverse order, and leave another customer out entirely. Verify that the first customer ends up with the newer record and the second one stays unchanged. Test the assumption that your sequence reflects the order you care about. Arrival time and business event time aren’t necessarily the same."
+    ],
+    [
+      "Close",
+      "The common thread: test what happens when the data does not arrive the way you expected. A green run is useful, but so is knowing which version of the truth you’re looking at. That’s Previously in Data Platforms."
+    ]
+  ],
+  "show": "Previously in Data Platforms",
+  "period": "Coverage date 2026-12-01 · Published Dec. 9, 2026",
+  "say": {
+    "Q&A": "Q and A",
+    "SQL": "S-Q-L",
+    "KPI": "K-P-I",
+    "Power BI": "Power B-I",
+    "Databricks": "Data bricks",
+    "DirectQuery": "Direct Query",
+    "REPLACE USING": "Replace Using",
+    "18.2": "eighteen point two"
+  }
+}

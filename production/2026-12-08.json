@@ -1,0 +1,80 @@
+{
+  "title": "Do the numbers and permissions survive the move?",
+  "summary": "Databricks, Fabric, and Snowflake all give report owners a reason to test what moves with a dashboard, and what doesn’t.",
+  "highlights": [
+    "Databricks to Power BI: a live query versus an imported copy",
+    "Snowflake: a rebuilt dashboard isn’t proof the numbers match",
+    "Fabric: verify the identity that actually queries the data"
+  ],
+  "sources": [
+    [
+      "Azure Databricks: December release notes",
+      "https://learn.microsoft.com/en-us/azure/databricks/release-notes/product/2026/december#publishing-metric-views-to-power-bi-is-generally-available"
+    ],
+    [
+      "Microsoft: DirectQuery and Import for Databricks metric views",
+      "https://learn.microsoft.com/en-us/azure/databricks/partners/bi/power-bi/publish-metric-views"
+    ],
+    [
+      "Snowflake: dashboard migration preview expands to Azure",
+      "https://docs.snowflake.com/en/release-notes/2026/other/2026-12-01-dashboards-connected-bi-migration-azure-preview"
+    ],
+    [
+      "Snowflake: dashboard migration prerequisites",
+      "https://docs.snowflake.com/en/user-guide/snowflake-dashboards#migrating-dashboards-from-third-party-bi-tools"
+    ],
+    [
+      "Microsoft: OneLake security and delegated identity in Fabric",
+      "https://learn.microsoft.com/en-us/fabric/onelake/security/sql-analytics-endpoint-onelake-security"
+    ],
+    [
+      "Microsoft: Power BI Q&A retirement",
+      "https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-q-and-a"
+    ],
+    [
+      "Previously in Azure: December 8 release recap",
+      "https://cterpening.github.io/previously-in-azure/episodes/2026-12-08/"
+    ]
+  ],
+  "chapters": [
+    [
+      "Opening",
+      "Previously in Data Platforms. Your dashboard moved. The charts look the same. But do they still add up to the same number? And can the same people see it? We’ll look at a Databricks metric view going into Power BI, Power BI reports moving the other way into Snowflake, and what Microsoft Fabric says about the identity actually reading the data."
+    ],
+    [
+      "About the show",
+      "This is an independent data-platform briefing with AI-generated narration. The Azure show has the launch headline. Here, let’s look at what I’d test before switching users over."
+    ],
+    [
+      "Databricks · Live query or imported copy",
+      "Databricks made publishing Unity Catalog metric views to Power BI generally available on December eighth. A metric view defines measures, like total sales, so they’re not reinvented every time somebody makes a chart. But the publishing choice matters. In DirectQuery, Power BI queries the metric view and Unity Catalog access controls apply at the source under the identity Databricks sees. In Import, Power BI copies the data. Unity Catalog policies do not govern that imported copy. You need to set up and test the protections in Power BI.\n\nAlso check the math. Some measures do not make the translation. If a measure depends on a field that wasn’t exposed as a dimension, it can be left out. Don’t expose a sensitive field just to get a calculation through. Figure out what the target report actually needs, then compare it with the source."
+    ],
+    [
+      "Snowflake · A rebuilt report is a starting point",
+      "Snowflake’s December first change goes in the other direction. In preview, Snowflake on Azure can rebuild supported Tableau or Power BI reports as Snowflake dashboards through Horizon Catalog connectors. The underlying data has to be in Snowflake already. The tool can recreate visuals and generate the SQL behind the tiles. A chart that looks right is not proof that it uses the same filters, rounding, or business definitions.\n\nTake a sales tile, for example. What counts as a sale? Does the number exclude returns the same way it did before? Check the generated query and compare one real result at the same point in time before you retire the old dashboard."
+    ],
+    [
+      "Fabric · Test the identity, not just the report",
+      "Microsoft’s Fabric architecture guide gives us a useful third lens. It distinguishes paths that pass through the caller’s identity from delegated connections and paths that can use the item owner’s identity. This is guidance, not a new Fabric launch. The point is that you can’t tell which person’s permissions are being checked just by looking at the report. Test the actual connection and mode you intend to ship. Don’t do the whole exercise as a workspace admin; that can hide problems your users will see."
+    ],
+    [
+      "Retirement Watch · legacy Power BI Q&A",
+      "One date for the radar. Microsoft’s current documentation says legacy Power BI Q&A experiences are going away in February 2027. Inventory reports that use a Q&A visual or button. If you’re considering Copilot as a replacement, test it with the license and tenant settings your report users actually have."
+    ],
+    [
+      "Close · One report, two viewers",
+      "Here’s the check I’d keep. Pick one KPI, break it down by region, and use the same filters and refresh point in both systems. Test with one person who should see the restricted region and one who shouldn’t. If the total changes or the wrong viewer can see the region, the dashboard isn’t ready to move. That’s Previously in Data Platforms."
+    ]
+  ],
+  "show": "Previously in Data Platforms",
+  "period": "Coverage date 2026-12-08 · Published Dec. 9, 2026",
+  "say": {
+    "Q&A": "Q and A",
+    "SQL": "S-Q-L",
+    "KPI": "K-P-I",
+    "Power BI": "Power B-I",
+    "Databricks": "Data bricks",
+    "DirectQuery": "Direct Query",
+    "REPLACE USING": "Replace Using"
+  }
+}
