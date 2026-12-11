@@ -1,0 +1,54 @@
+{
+  "title": "Databricks changes Delta writes and Lakewatch alert delivery",
+  "show": "Previously in Data Platforms",
+  "period": "December 10, 2026 Eastern",
+  "chapters": [
+    [
+      "Headlines",
+      "Previously in Data Platforms, for December 10. Databricks is changing Delta writes and Lakewatch alert delivery. There are also new options in Databricks Genie and Snowflake Cortex AI. This briefing uses AI-generated narration."
+    ],
+    [
+      "Delta write behavior",
+      "Databricks says the Delta changes start on or after December 10 for Databricks Runtime 19 and above and on serverless compute. In an insert by name, nested struct fields match by name. In positional inserts, they match by position. Some appends that omit nested fields can also fail. If you write arrays or maps containing structs, test a representative production schema in a safe copy. Verify the values land in the intended fields and compare the results before and after. A successful write by itself does not tell you that a nested value landed where you intended."
+    ],
+    [
+      "Snowflake model access",
+      "Snowflake’s December 10 note lists additional generally available models in Cortex AI, including Claude Haiku 5.5 and GPT-6.1. That is Snowflake availability, not the original launch of those models. Before updating a production query, check the model access and region requirements for your account and run your existing quality checks against the new model."
+    ],
+    [
+      "Lakewatch alert exports",
+      "Databricks also changed the network path for Lakewatch alerts and system-error exports. Jira, ServiceNow, Tines, and webhook destinations now see traffic coming from the workspace region’s Databricks serverless outbound IP addresses. If a destination uses an IP allowlist, compare it with the official ranges and send a test alert all the way to the recipient. Databricks stages releases, so verify your workspace rather than assuming every account changes at once."
+    ],
+    [
+      "Genie for Industries",
+      "Databricks also lists Genie for Industries as generally available. Its industry context engines bring packaged definitions and metrics to Genie One. Before using one for reporting, compare its definitions with the ones your organization already uses."
+    ],
+    [
+      "One More Byte",
+      "A nested field is a drawer inside a drawer. Label both before moving day."
+    ]
+  ],
+  "sources": [
+    [
+      "Databricks: Upcoming behavior changes for Delta table writes",
+      "https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-behavior-changes-for-delta-table-writes"
+    ],
+    [
+      "Snowflake: Feature release notes and Cortex model additions",
+      "https://docs.snowflake.com/en/release-notes/2026/other/2026-12-10-cortex-models-ga"
+    ],
+    [
+      "Databricks: December 10 Lakewatch and Genie for Industries release notes",
+      "https://docs.databricks.com/aws/en/release-notes/product/2026/december"
+    ]
+  ],
+  "say": {},
+  "published": "2026-12-11",
+  "summary": "Databricks changes Delta writes and Lakewatch alert delivery.",
+  "highlights": [
+    "Delta write behavior",
+    "Snowflake model access",
+    "Lakewatch alert exports",
+    "Genie for Industries"
+  ]
+}
