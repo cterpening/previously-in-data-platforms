@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Previously in Data Platforms</title>
+    <link>https://cterpening.github.io/previously-in-data-platforms/</link>
+    <atom:link href="https://cterpening.github.io/previously-in-data-platforms/feed.xml" rel="self" type="application/rss+xml" />
+    <description>An independent short briefing. Updates across Databricks, Microsoft Fabric, Snowflake, and other data platforms, and what to check next. Narration is AI-generated.</description>
+    <language>en-us</language>
+    <itunes:author>Previously in Data Platforms</itunes:author>
+    <itunes:owner>
+      <itunes:name>Previously in Data Platforms</itunes:name>
+      <itunes:email>PreviouslyInPodcasts@hotmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://cterpening.github.io/previously-in-data-platforms/artwork/show-cover.jpg" />
+    <itunes:category text="Technology" />
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Snowflake previews caller’s-rights semantic views</title>
+      <link>https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-11/</link>
+      <description>December 11, 2026 coverage: Snowflake previews caller’s-rights semantic views. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-11/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-11/</guid>
+      <pubDate>Sat, 12 Dec 2026 08:06:58 +0000</pubDate>
+      <itunes:duration>00:01:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-data-platforms/previously-in-data-platforms-2026-12-11.mp3" length="1036167" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Databricks changes Delta writes and Lakewatch alert delivery</title>
+      <link>https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-10/</link>
+      <description>December 10, 2026 coverage: Databricks changes Delta writes and Lakewatch alert delivery. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-10/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-10/</guid>
+      <pubDate>Fri, 11 Dec 2026 08:10:00 +0000</pubDate>
+      <itunes:duration>00:02:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-data-platforms/previously-in-data-platforms-2026-12-10.mp3?v=b85202b8fcbd" length="1692391" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>What your data-sharing rules actually enforce</title>
+      <link>https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-09/</link>
+      <description>December 9, 2026 coverage: Snowflake makes join policies generally available and previews two ways to manage integration boundaries. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-09/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-09/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:47:55 +0000</pubDate>
+      <itunes:duration>00:02:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-data-platforms/previously-in-data-platforms-2026-12-09.mp3" length="1651324" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Do the numbers and permissions survive the move?</title>
+      <link>https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-08/</link>
+      <description>December 8, 2026 coverage: Databricks, Fabric, and Snowflake all give report owners a reason to test what moves with a dashboard, and what doesn’t. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-08/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-08/</guid>
+      <pubDate>Wed, 09 Dec 2026 23:34:21 +0000</pubDate>
+      <itunes:duration>00:03:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-data-platforms/previously-in-data-platforms-2026-12-08.mp3" length="2818238" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Make the warehouse faster without changing the answers</title>
+      <link>https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-04/</link>
+      <description>December 4, 2026 coverage: Snowflake’s Dynamic Tables and Optima Clustering updates call for two different before-and-after checks. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-04/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-04/</guid>
+      <pubDate>Wed, 09 Dec 2026 23:34:21 +0000</pubDate>
+      <itunes:duration>00:02:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-data-platforms/previously-in-data-platforms-2026-12-04.mp3" length="1693321" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>When a data pipeline should say no</title>
+      <link>https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-01/</link>
+      <description>December 1, 2026 coverage: Snowflake puts a failed quality check to work, and Databricks handles partial snapshots that arrive out of order. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-01/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-01/</guid>
+      <pubDate>Wed, 09 Dec 2026 23:34:21 +0000</pubDate>
+      <itunes:duration>00:02:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-data-platforms/previously-in-data-platforms-2026-12-01.mp3" length="1735284" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
