@@ -17,8 +17,8 @@
     <itunes:type>episodic</itunes:type>
     <item>
       <title>Snowflake previews caller’s-rights semantic views</title>
-      <link>https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-11/</link>
-      <description>December 11, 2026 coverage: Snowflake previews caller’s-rights semantic views. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-11/</description>
+      <link>https://data-platforms.previouslyinpodcasts.com/episodes/2026-12-11/</link>
+      <description>&lt;p&gt;December 11, 2026 coverage: Snowflake previews caller’s-rights semantic views. AI-generated narration.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://data-platforms.previouslyinpodcasts.com/episodes/2026-12-11/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://docs.snowflake.com/en/release-notes/2026/other/2026-12-11-semantic-views-callers-rights-preview&quot;&gt;Snowflake: caller’s-rights semantic views&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.snowflake.com/en/release-notes/new-features&quot;&gt;Snowflake: December feature releases&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.snowflake.com/en/release-notes/2026/other/2026-12-11-hybrid-tables-china-ga&quot;&gt;Snowflake: hybrid tables in China&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.databricks.com/aws/en/release-notes/product&quot;&gt;Databricks: platform release notes and model retirement&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-11/</guid>
       <pubDate>Sat, 12 Dec 2026 08:06:58 +0000</pubDate>
       <itunes:duration>00:01:26</itunes:duration>
@@ -27,8 +27,8 @@
     </item>
     <item>
       <title>Databricks changes Delta writes and Lakewatch alert delivery</title>
-      <link>https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-10/</link>
-      <description>December 10, 2026 coverage: Databricks changes Delta writes and Lakewatch alert delivery. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-10/</description>
+      <link>https://data-platforms.previouslyinpodcasts.com/episodes/2026-12-10/</link>
+      <description>&lt;p&gt;December 10, 2026 coverage: Databricks changes Delta writes and Lakewatch alert delivery. AI-generated narration.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://data-platforms.previouslyinpodcasts.com/episodes/2026-12-10/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-behavior-changes-for-delta-table-writes&quot;&gt;Databricks: Upcoming behavior changes for Delta table writes&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.snowflake.com/en/release-notes/2026/other/2026-12-10-cortex-models-ga&quot;&gt;Snowflake: Feature release notes and Cortex model additions&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.databricks.com/aws/en/release-notes/product/2026/december&quot;&gt;Databricks: December 10 Lakewatch and Genie for Industries release notes&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-10/</guid>
       <pubDate>Fri, 11 Dec 2026 08:10:00 +0000</pubDate>
       <itunes:duration>00:02:21</itunes:duration>
@@ -37,8 +37,8 @@
     </item>
     <item>
       <title>What your data-sharing rules actually enforce</title>
-      <link>https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-09/</link>
-      <description>December 9, 2026 coverage: Snowflake makes join policies generally available and previews two ways to manage integration boundaries. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-09/</description>
+      <link>https://data-platforms.previouslyinpodcasts.com/episodes/2026-12-09/</link>
+      <description>&lt;p&gt;December 9, 2026 coverage: Snowflake makes join policies generally available and previews two ways to manage integration boundaries. Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://data-platforms.previouslyinpodcasts.com/episodes/2026-12-09/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://docs.snowflake.com/en/release-notes/2026/other/2026-12-09-join-policies-ga&quot;&gt;Snowflake: December 9 join-policy general availability&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.snowflake.com/en/user-guide/join-policies&quot;&gt;Snowflake: join-policy behavior and limitations&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.snowflake.com/en/release-notes/2026/other/2026-12-09-horizon-catalog-connectors-stable-egress-ips&quot;&gt;Snowflake: stable connector egress preview&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.snowflake.com/en/release-notes/2026/other/2026-12-09-organization-usage-integrations-view-preview&quot;&gt;Snowflake: organization integrations inventory preview&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.snowflake.com/en/sql-reference/organization-usage/integrations&quot;&gt;Snowflake: Integrations view scope and columns&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-09/</guid>
       <pubDate>Thu, 10 Dec 2026 10:47:55 +0000</pubDate>
       <itunes:duration>00:02:18</itunes:duration>
@@ -47,8 +47,8 @@
     </item>
     <item>
       <title>Do the numbers and permissions survive the move?</title>
-      <link>https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-08/</link>
-      <description>December 8, 2026 coverage: Databricks, Fabric, and Snowflake all give report owners a reason to test what moves with a dashboard, and what doesn’t. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-08/</description>
+      <link>https://data-platforms.previouslyinpodcasts.com/episodes/2026-12-08/</link>
+      <description>&lt;p&gt;December 8, 2026 coverage: Databricks, Fabric, and Snowflake all give report owners a reason to test what moves with a dashboard, and what doesn’t. Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://data-platforms.previouslyinpodcasts.com/episodes/2026-12-08/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://learn.microsoft.com/en-us/azure/databricks/release-notes/product/2026/december#publishing-metric-views-to-power-bi-is-generally-available&quot;&gt;Azure Databricks: December release notes&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://learn.microsoft.com/en-us/azure/databricks/partners/bi/power-bi/publish-metric-views&quot;&gt;Microsoft: DirectQuery and Import for Databricks metric views&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.snowflake.com/en/release-notes/2026/other/2026-12-01-dashboards-connected-bi-migration-azure-preview&quot;&gt;Snowflake: dashboard migration preview expands to Azure&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.snowflake.com/en/user-guide/snowflake-dashboards#migrating-dashboards-from-third-party-bi-tools&quot;&gt;Snowflake: dashboard migration prerequisites&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://learn.microsoft.com/en-us/fabric/onelake/security/sql-analytics-endpoint-onelake-security&quot;&gt;Microsoft: OneLake security and delegated identity in Fabric&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-q-and-a&quot;&gt;Microsoft: Power BI Q&amp;amp;A retirement&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-08/</guid>
       <pubDate>Wed, 09 Dec 2026 23:34:21 +0000</pubDate>
       <itunes:duration>00:03:55</itunes:duration>
@@ -57,8 +57,8 @@
     </item>
     <item>
       <title>Make the warehouse faster without changing the answers</title>
-      <link>https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-04/</link>
-      <description>December 4, 2026 coverage: Snowflake’s Dynamic Tables and Optima Clustering updates call for two different before-and-after checks. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-04/</description>
+      <link>https://data-platforms.previouslyinpodcasts.com/episodes/2026-12-04/</link>
+      <description>&lt;p&gt;December 4, 2026 coverage: Snowflake’s Dynamic Tables and Optima Clustering updates call for two different before-and-after checks. Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://data-platforms.previouslyinpodcasts.com/episodes/2026-12-04/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://docs.snowflake.com/en/release-notes/2026/other/2026-12-04-dynamic-tables-scd-type-2-lead-lag&quot;&gt;Snowflake: faster Type 2 pipelines with Dynamic Tables&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.snowflake.com/en/release-notes/2026/other/2026-12-04-optima-clustering-key-selection-ga&quot;&gt;Snowflake: Optima automatic clustering key selection (GA)&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-04/</guid>
       <pubDate>Wed, 09 Dec 2026 23:34:21 +0000</pubDate>
       <itunes:duration>00:02:21</itunes:duration>
@@ -67,8 +67,8 @@
     </item>
     <item>
       <title>When a data pipeline should say no</title>
-      <link>https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-01/</link>
-      <description>December 1, 2026 coverage: Snowflake puts a failed quality check to work, and Databricks handles partial snapshots that arrive out of order. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-01/</description>
+      <link>https://data-platforms.previouslyinpodcasts.com/episodes/2026-12-01/</link>
+      <description>&lt;p&gt;December 1, 2026 coverage: Snowflake puts a failed quality check to work, and Databricks handles partial snapshots that arrive out of order. Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://data-platforms.previouslyinpodcasts.com/episodes/2026-12-01/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://docs.snowflake.com/en/release-notes/2026/other/2026-12-01-data-quality-violation-actions&quot;&gt;Snowflake: violation actions for data quality checks (preview)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.databricks.com/aws/en/release-notes/product/2026/december#replace-using-flows-are-now-generally-available&quot;&gt;Databricks: December notes for REPLACE USING flows&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-01/</guid>
       <pubDate>Wed, 09 Dec 2026 23:34:21 +0000</pubDate>
       <itunes:duration>00:02:25</itunes:duration>
