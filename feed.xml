@@ -16,6 +16,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Snowflake reports disruption across Azure-hosted regions</title>
+      <link>https://data-platforms.previouslyinpodcasts.com/episodes/2026-12-13/</link>
+      <description>&lt;p&gt;Snowflake reported disruption to queries and data pipelines across affected Azure-hosted regions. Check failed tasks, ingestion and replication before retrying. The timing points to a possible link to the Azure Storage outage, but the providers have not explicitly confirmed it.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://data-platforms.previouslyinpodcasts.com/episodes/2026-12-13/"&gt;https://data-platforms.previouslyinpodcasts.com/episodes/2026-12-13/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Snowflake incident INC20000401 - &lt;a href="https://status.snowflake.com/incidents/5hnxv3mvwq0f"&gt;https://status.snowflake.com/incidents/5hnxv3mvwq0f&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Microsoft Azure status history, incident YG6T-SK8 - &lt;a href="https://azure.status.microsoft/en-us/status/history/"&gt;https://azure.status.microsoft/en-us/status/history/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-13/</guid>
+      <pubDate>Mon, 14 Dec 2026 13:02:02 +0000</pubDate>
+      <itunes:duration>00:01:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-data-platforms/previously-in-data-platforms-2026-12-13.mp3" length="1295737" type="audio/mpeg" />
+    </item>
+    <item>
       <title>Snowflake previews caller’s-rights semantic views</title>
       <link>https://data-platforms.previouslyinpodcasts.com/episodes/2026-12-11/</link>
       <description>&lt;p&gt;December 11, 2026 coverage: Snowflake previews caller’s-rights semantic views. AI-generated narration.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://data-platforms.previouslyinpodcasts.com/episodes/2026-12-11/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://docs.snowflake.com/en/release-notes/2026/other/2026-12-11-semantic-views-callers-rights-preview&quot;&gt;Snowflake: caller’s-rights semantic views&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.snowflake.com/en/release-notes/new-features&quot;&gt;Snowflake: December feature releases&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.snowflake.com/en/release-notes/2026/other/2026-12-11-hybrid-tables-china-ga&quot;&gt;Snowflake: hybrid tables in China&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.databricks.com/aws/en/release-notes/product&quot;&gt;Databricks: platform release notes and model retirement&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
