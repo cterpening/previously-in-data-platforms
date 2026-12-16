@@ -16,6 +16,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+  <title>Databricks changes the default sign-in idle timeout</title>
+  <link>https://data-platforms.previouslyinpodcasts.com/episodes/2026-12-15/</link>
+  <description>&lt;p&gt;Databricks announced a December 15 move from six to 24 hours for the default sign-in idle timeout. Existing custom limits stay in place.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://data-platforms.previouslyinpodcasts.com/episodes/2026-12-15/"&gt;https://data-platforms.previouslyinpodcasts.com/episodes/2026-12-15/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Databricks: upcoming sign-in session changes - &lt;a href="https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-increase-to-the-default-sign-in-session-idle-timeout"&gt;https://docs.databricks.com/aws/en/release-notes/whats-coming#upcoming-increase-to-the-default-sign-in-session-idle-timeout&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
+  <guid isPermaLink="true">https://cterpening.github.io/previously-in-data-platforms/episodes/2026-12-15/</guid>
+  <pubDate>Wed, 16 Dec 2026 08:05:48 +0000</pubDate>
+  <itunes:duration>00:01:08</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <enclosure url="https://cterpening.github.io/previously-in-data-platforms/previously-in-data-platforms-2026-12-15.mp3" length="821353" type="audio/mpeg" />
+</item>
+    <item>
   <title>Databricks makes the Lakeflow pipeline events table generally available</title>
   <link>https://data-platforms.previouslyinpodcasts.com/episodes/2026-12-14/</link>
   <description>&lt;p&gt;Databricks promoted its Lakeflow pipeline events system table to general availability and announced a beta for local replicas of shared data.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://data-platforms.previouslyinpodcasts.com/episodes/2026-12-14/"&gt;https://data-platforms.previouslyinpodcasts.com/episodes/2026-12-14/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Databricks on AWS: December release notes - &lt;a href="https://docs.databricks.com/aws/en/release-notes/product/2026/december"&gt;https://docs.databricks.com/aws/en/release-notes/product/2026/december&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
